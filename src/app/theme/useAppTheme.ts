@@ -1,0 +1,2 @@
+export { useAppTheme } from './ThemeProvider';
+
